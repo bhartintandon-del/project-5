@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Contact - My Flask Blog{% endblock %}
+
+{% block content %}
+<h2>Contact Me</h2>
+
+{% if success %}
+<div class="success-message">
+    ✓ Thank you for your message! I'll get back to you soon.
+</div>
+{% endif %}
+
+<p>I'd love to hear from you! Fill out the form below and I'll respond as soon as possible.</p>
+
+<form method="POST" style="max-width: 600px; margin-top: 2rem;">
+    <div>
+        <label for="name"><strong>Name</strong></label>
+        <input type="text" id="name" name="name" required placeholder="Your name">
+    </div>
+
+    <div>
+        <label for="email"><strong>Email</strong></label>
+        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+    </div>
+
+    <div>
+        <label for="subject"><strong>Subject</strong></label>
+        <input type="text" id="subject" name="subject" required placeholder="What is this about?">
+    </div>
+
+    <div>
+        <label for="message"><strong>Message</strong></label>
+        <textarea id="message" name="message" rows="6" required placeholder="Your message here..."></textarea>
+    </div>
+
+    <button type="submit">Send Message</button>
+</form>
+{% endblock %}

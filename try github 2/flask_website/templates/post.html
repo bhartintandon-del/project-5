@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }} - My Flask Blog{% endblock %}
+
+{% block content %}
+<article>
+    <h2>{{ post.title }}</h2>
+    <div class="meta">By {{ post.author }} on {{ post.date }}</div>
+    <hr style="margin: 1.5rem 0; border: none; border-top: 1px solid #e0e0e0;">
+    <div style="font-size: 1.1rem; line-height: 1.8; color: #555;">
+        {{ post.content }}
+    </div>
+    <hr style="margin: 2rem 0; border: none; border-top: 1px solid #e0e0e0;">
+    <a href="/" class="read-more">← Back to Home</a>
+</article>
+{% endblock %}

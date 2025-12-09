@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Server Error - My Flask Blog{% endblock %}
+
+{% block content %}
+<div style="text-align: center; padding: 2rem;">
+    <h2 style="font-size: 3rem; color: #f44336;">500</h2>
+    <p style="font-size: 1.5rem; color: #666;">Internal Server Error</p>
+    <p style="margin-top: 1rem; color: #999;">Something went wrong on our end. Please try again later.</p>
+    <a href="/" class="read-more" style="display: inline-block; margin-top: 2rem;">← Go Back Home</a>
+</div>
+{% endblock %}
